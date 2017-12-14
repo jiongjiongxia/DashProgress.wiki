@@ -31,8 +31,8 @@
         <attr name="dashroate" format="integer"></attr>圆形进度条此属性生效，从x轴的正轴开始顺时针绘制为0度
         <attr name="dashinnerstokewidth" format="dimension"/>圆形进度条此属性生效，进度的宽度
     </declare-styleable>
-## Dash Effect 虚线效果
-![](https://github.com/jiongjiongxia/DashProgress/blob/master/device-2017-12-14-204231.png) 
-## Line Effect 实线效果
-![](https://github.com/jiongjiongxia/DashProgress/blob/master/device-2017-12-14-204304.png)
+## Dash Effect 虚线效果 && Line Effect 实线效果
+<img src="https://github.com/jiongjiongxia/DashProgress/blob/master/device-2017-12-14-204231.png" width = "400" height = "640" alt="虚线" align=center />
+<img src="https://github.com/jiongjiongxia/DashProgress/blob/master/device-2017-12-14-204304.png" width = "400" height = "640" alt="实线" align=center />
+
 
